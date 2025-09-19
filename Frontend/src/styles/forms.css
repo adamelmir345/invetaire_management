@@ -1,0 +1,142 @@
+/* Styles uniformes pour tous les éléments de formulaire */
+
+/* Style de base pour tous les champs de saisie */
+.form-input,
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="tel"],
+input[type="date"],
+input[type="search"],
+select,
+textarea,
+/* Sélecteurs génériques pour cibler tous les inputs */
+input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not([type="button"]):not([type="reset"]),
+select,
+textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 0.375rem;
+  border: 1px solid #d1d5db;
+  background-color: #fff;
+  color: #1f2937;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+/* Style pour le mode sombre */
+.dark input[type="text"],
+.dark input[type="email"],
+.dark input[type="password"],
+.dark input[type="number"],
+.dark input[type="tel"],
+.dark input[type="date"],
+.dark input[type="search"],
+.dark select,
+.dark textarea,
+.dark .form-input,
+/* Sélecteurs génériques pour cibler tous les inputs en mode sombre */
+.dark input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not([type="button"]):not([type="reset"]),
+/* Pour les champs avec classes Tailwind en mode sombre */
+.dark [class*="dark:bg-gray-700"],
+.dark [class*="dark:bg-gray-800"],
+.dark [class*="dark:bg-gray-900"] {
+  background-color: #374151 !important;
+  border-color: #4b5563 !important;
+  color: #f3f4f6 !important;
+  caret-color: #f3f4f6 !important;
+}
+
+/* Style au focus */
+.form-input:focus,
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+input[type="number"]:focus,
+input[type="tel"]:focus,
+input[type="date"]:focus,
+input[type="search"]:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
+}
+
+/* Style d'erreur */
+.form-input.error,
+input.error,
+select.error,
+textarea.error,
+.border-red-500 {
+  border-color: #ef4444 !important;
+}
+
+/* Style pour les champs désactivés */
+.form-input:disabled,
+input:disabled,
+select:disabled,
+textarea:disabled {
+  background-color: #f3f4f6;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+/* Style pour le dark mode pour les champs désactivés */
+.dark .form-input:disabled,
+.dark input:disabled,
+.dark select:disabled,
+.dark textarea:disabled {
+  background-color: #1f2937 !important;
+  color: #9ca3af !important;
+}
+
+/* Style pour les textarea */
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* Styles pour les champs avec icônes */
+.relative input[type="text"],
+.relative input[type="email"],
+.relative input[type="password"],
+.relative input[type="number"],
+.relative input[type="tel"],
+.relative input[type="date"],
+.relative input[type="search"] {
+  text-indent: 15px; /* Plus d'espace entre l'icône et le texte */
+  letter-spacing: 0.03em; /* Légère augmentation de l'espacement entre les lettres */
+}
+
+/* Ajoute un padding supplémentaire pour les placeholders */
+::placeholder {
+  padding-left: 10px;
+}
+
+/* Labels uniformes */
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+.dark label {
+  color: #d1d5db;
+}
+
+/* Groupe de formulaire */
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+/* Messages d'erreur */
+.error-message {
+  font-size: 0.75rem;
+  color: #ef4444;
+  margin-top: 0.25rem;
+}

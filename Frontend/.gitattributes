@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.{cmd,[cC][mM][dD]} text eol=crlf
+*.{bat,[bB][aA][tT]} text eol=crlf
+*.{js,jsx,ts,tsx,css,scss,json,yml,yaml,md,html} text eol=lf
+*.{png,jpg,jpeg,gif,ico,svg} binary 
